@@ -1,0 +1,614 @@
+
+/* ==============================
+   1. BASIC RESET
+================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Manrope', sans-serif;
+    background-color: #F6F4ED;
+    color: #252922;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+/* ==============================
+   2. DESIGN SYSTEM
+================================ */
+
+:root {
+    --forest: #496447;
+    --sage: #A4B494;
+    --cream: #F6F4ED;
+    --earth: #D8A66A;
+    --charcoal: #252922;
+    --muted: #777B72;
+    --white: #FFFFFF;
+    --border: #E5E3DA;
+}
+
+
+/* ==============================
+   3. NAVBAR
+================================ */
+
+.navbar {
+    width: 100%;
+    min-height: 82px;
+    padding: 20px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--border);
+}
+
+.logo {
+    font-family: 'DM Serif Display', serif;
+    font-size: 30px;
+    letter-spacing: 1px;
+    color: var(--forest);
+}
+
+.logo span {
+    color: var(--earth);
+}
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.nav-menu a {
+    font-size: 13px;
+    color: var(--muted);
+    transition: 0.3s;
+}
+
+.nav-menu a:hover,
+.nav-menu a.active {
+    color: var(--forest);
+}
+
+.nav-button {
+    padding: 11px 18px;
+    background-color: var(--forest);
+    color: var(--white);
+    border-radius: 5px;
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.nav-button:hover {
+    background-color: var(--charcoal);
+}
+
+
+/* ==============================
+   4. HERO SECTION
+================================ */
+
+.hero {
+    padding: 75px 8%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.hero-content {
+    max-width: 550px;
+}
+
+.eyebrow {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: var(--forest);
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-family: 'DM Serif Display', serif;
+    font-size: clamp(52px, 6vw, 82px);
+    font-weight: 400;
+    line-height: 1.08;
+    letter-spacing: -2px;
+}
+
+.hero h1 span {
+    color: var(--forest);
+    font-style: italic;
+}
+
+.hero-description {
+    max-width: 430px;
+    margin-top: 25px;
+    font-size: 14px;
+    color: var(--muted);
+    line-height: 1.9;
+}
+
+.hero-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.primary-button {
+    display: inline-block;
+    background-color: var(--forest);
+    color: var(--white);
+    padding: 14px 22px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.primary-button:hover {
+    background-color: var(--charcoal);
+    transform: translateY(-2px);
+}
+
+.secondary-button {
+    display: inline-block;
+    border: 1px solid var(--border);
+    background-color: transparent;
+    padding: 14px 22px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.secondary-button:hover {
+    border-color: var(--forest);
+    color: var(--forest);
+}
+
+.hero-note {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 35px;
+    color: var(--muted);
+    font-size: 11px;
+}
+
+.note-dot {
+    width: 8px;
+    height: 8px;
+    background-color: var(--sage);
+    border-radius: 50%;
+}
+
+
+/* ==============================
+   5. HERO IMAGE
+================================ */
+
+.hero-image {
+    min-height: 450px;
+    border-radius: 4px;
+    background-image:
+        linear-gradient(
+            to top,
+            rgba(30, 40, 28, 0.55),
+            rgba(30, 40, 28, 0.05)
+        ),
+        url('/assets/css/images/hero.jpg');
+
+    background-position: center;
+    background-size: cover;
+    position: relative;
+    overflow: hidden;
+}
+
+.image-overlay {
+    position: absolute;
+    bottom: 30px;
+    left: 30px;
+    color: var(--white);
+}
+
+.image-overlay p {
+    font-family: 'DM Serif Display', serif;
+    font-size: 25px;
+}
+
+
+/* ==============================
+   6. INTRO SECTION
+================================ */
+
+.intro-section {
+    padding: 80px 8%;
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+}
+
+.intro-heading h2 {
+    max-width: 500px;
+    font-family: 'DM Serif Display', serif;
+    font-size: 42px;
+    font-weight: 400;
+    line-height: 1.25;
+}
+
+.intro-description {
+    max-width: 500px;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.intro-description p + p {
+    margin-top: 20px;
+}
+
+
+/* ==============================
+   7. CATEGORY SECTION
+================================ */
+
+.category-section {
+    padding: 85px 8%;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    margin-bottom: 35px;
+    gap: 20px;
+}
+
+.section-heading h2 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 45px;
+    font-weight: 400;
+}
+
+.text-link {
+    color: var(--forest);
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.category-card {
+    position: relative;
+    min-height: 280px;
+    padding: 28px;
+    border-radius: 5px;
+    transition: 0.3s;
+    display: flex;
+    flex-direction: column;
+}
+
+.category-card:hover {
+    transform: translateY(-5px);
+}
+
+.organic {
+    background-color: #E4E9DD;
+}
+
+.paper {
+    background-color: #EEE6D8;
+}
+
+.plastic {
+    background-color: #DCE8E6;
+}
+
+.other {
+    background-color: #E9E4DF;
+}
+
+.category-number {
+    font-size: 11px;
+    color: var(--muted);
+}
+
+.category-icon {
+    font-size: 36px;
+    color: var(--forest);
+    margin-top: 25px;
+}
+
+.category-card h3 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 26px;
+    font-weight: 400;
+    margin-top: 15px;
+}
+
+.category-card p {
+    color: var(--muted);
+    font-size: 12px;
+    margin-top: 8px;
+}
+
+.card-link {
+    color: var(--forest);
+    font-size: 12px;
+    font-weight: 700;
+    margin-top: auto;
+    padding-top: 25px;
+}
+
+
+/* ==============================
+   8. DROP POINT SECTION
+================================ */
+
+.drop-section {
+    background-color: var(--forest);
+    color: var(--white);
+    padding: 70px 8%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.drop-content .eyebrow {
+    color: #D3DEC8;
+}
+
+.drop-content h2 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 48px;
+    font-weight: 400;
+    line-height: 1.2;
+    max-width: 500px;
+}
+
+.drop-content > p:not(.eyebrow) {
+    color: #D6DDD2;
+    max-width: 430px;
+    font-size: 13px;
+    margin-top: 20px;
+    line-height: 1.9;
+}
+
+.drop-content .primary-button {
+    margin-top: 30px;
+    background-color: var(--cream);
+    color: var(--forest);
+}
+
+.drop-content .primary-button:hover {
+    background-color: var(--white);
+}
+
+.drop-decoration {
+    text-align: center;
+}
+
+.drop-circle {
+    width: 230px;
+    height: 230px;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 50%;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.drop-circle span {
+    font-size: 90px;
+    color: #D3DEC8;
+}
+
+.drop-decoration p {
+    font-size: 12px;
+    color: #D6DDD2;
+    margin-top: 20px;
+    letter-spacing: 1px;
+}
+
+
+/* ==============================
+   9. ACTIVITY SECTION
+================================ */
+
+.activity-preview {
+    padding: 75px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.activity-preview h2 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 40px;
+    font-weight: 400;
+}
+
+.activity-preview p:not(.eyebrow) {
+    color: var(--muted);
+    font-size: 13px;
+    max-width: 500px;
+    margin-top: 15px;
+}
+
+
+/* ==============================
+   10. FOOTER
+================================ */
+
+.footer {
+    padding: 30px 8%;
+    border-top: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.footer-logo {
+    font-size: 24px;
+}
+
+.footer p {
+    font-size: 11px;
+    color: var(--muted);
+}
+
+
+/* ==============================
+   11. RESPONSIVE
+================================ */
+
+@media (max-width: 1000px) {
+
+    .category-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero {
+        gap: 35px;
+    }
+
+    .hero-image {
+        min-height: 380px;
+    }
+
+    .nav-menu {
+        gap: 20px;
+    }
+}
+
+
+@media (max-width: 700px) {
+
+    .navbar {
+        padding: 20px 5%;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .nav-menu {
+        order: 3;
+        width: 100%;
+        overflow-x: auto;
+        gap: 25px;
+        padding-top: 10px;
+    }
+
+    .nav-menu a {
+        white-space: nowrap;
+    }
+
+    .nav-button {
+        font-size: 11px;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding: 55px 5%;
+    }
+
+    .hero h1 {
+        font-size: 58px;
+    }
+
+    .hero-image {
+        min-height: 330px;
+    }
+
+    .intro-section {
+        grid-template-columns: 1fr;
+        padding: 55px 5%;
+        gap: 30px;
+    }
+
+    .intro-heading h2 {
+        font-size: 34px;
+    }
+
+    .category-section {
+        padding: 55px 5%;
+    }
+
+    .section-heading {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .section-heading h2 {
+        font-size: 36px;
+    }
+
+    .category-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .category-card {
+        min-height: 250px;
+    }
+
+    .drop-section {
+        grid-template-columns: 1fr;
+        padding: 55px 5%;
+    }
+
+    .drop-content h2 {
+        font-size: 38px;
+    }
+
+    .drop-circle {
+        width: 180px;
+        height: 180px;
+    }
+
+    .drop-circle span {
+        font-size: 70px;
+    }
+
+    .activity-preview {
+        padding: 55px 5%;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .activity-preview h2 {
+        font-size: 34px;
+    }
+
+    .footer {
+        padding: 30px 5%;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
